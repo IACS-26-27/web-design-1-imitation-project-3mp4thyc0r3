@@ -9,6 +9,7 @@
     content: "Mobile";
     background-color: #c8787888;
   }
+
   /* End mobile label */
 }
 
@@ -21,6 +22,7 @@
     content: "Laptop";
     background-color: #45454588;
   }
+
   /* End laptop label */
 }
 
@@ -33,6 +35,7 @@
     content: "Wide";
     background-color: #00438888;
   }
+
   /* End widescreen label */
 }
 
@@ -41,8 +44,8 @@
 /* Code to insert circular label label to show how responsive code is working on lower right */
 main::before {
   position: fixed;
-  bottom: 2px;
-  right: 2px;
+  bottom: 2dvh;
+  right: 2dvh;
   color: #efefef;
   border-radius: 50%;
   width: 45px;
@@ -52,4 +55,141 @@ main::before {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.praise-regular {
+  font-family: "Praise", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bpmf-huninn-regular {
+  font-family: "Bpmf Huninn", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.hammersmith-one-regular {
+  font-family: "Hammersmith One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+main {
+  background-image: url(background.jpeg);
+  background-size: 100dvh;
+  background-repeat: no-repeat;
+}
+
+.title {
+  color: red;
+  position: absolute;
+  rotate: -2deg;
+  top: -10dvh;
+  left: 4dvh;
+  font-size: 8dvh;
+}
+
+.Whispers {
+  color: white;
+  position: absolute;
+  rotate: -10deg;
+  top: 8dvh;
+  left: 15dvh;
+  font-size: 4dvh;
+}
+
+.Show-details {
+  padding-top: 21dvh;
+  padding-left: 3dvh;
+  font-size: 3dvh;
+}
+
+H1 {
+  size: 120px;
+  padding-top: 5px;
+  padding-left: 5px;
+  font-family: "Praise", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+em {
+  color: rgb(255, 247, 224);
+}
+
+h2 {
+  color: white;
+  font-size: 3dvh;
+  font-family: "Bpmf Huninn", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-bottom: -2dvh;
+}
+
+p {
+  text: small;
+  color: rgb(210, 210, 210);
+  max-width: 50dvh;
+
+}
+
+h3 {
+  color: rgb(237, 174, 0);
+  font-size: 8dvh;
+  font-family: "Hammersmith One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.Musical {
+  padding-left: 3dvh;
+  max-width: 3dvh;
+  margin-top: 5dvh;
+  margin-bottom: -5dvh;
+}
+
+h4 {
+  color: rgb(242, 0, 149);
+  font-family: "Hammersmith One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 9dvh;
+  max-width: 50dvh;
+  margin-bottom: -2dvh;
+  line-height: 10dvh;
+  padding-top: 1dvh;
+  padding-left: 1dvh;
+}
+
+.Barcode {
+  padding-left: 1dvh;
+  padding-bottom: 2dvh;
+  margin-top: 5dvh;
+}
+
+img {
+  width: 10dvw;
+}
+
+/* DO THIS NEXT TIME!!! (Rachel, 11/19/26 */
+
+.Sell {
+  color: rgb(196, 150, 124);
+  padding-left: 50px;
+  margin-top: -150px;
+  max-width: 250px;
+  padding-bottom: 15px;
+}
+
+h5 {
+  font-family: "Hammersmith One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: larger;
+  line-height: 35px;
+}
+
+footer {
+  font-size: 2dvh;
 }
