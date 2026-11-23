@@ -128,7 +128,7 @@ h2 {
 }
 
 p {
-  text: small;
+  size: small;
   color: rgb(210, 210, 210);
   max-width: 50dvh;
 
@@ -145,8 +145,9 @@ h3 {
 .Musical {
   padding-left: 3dvh;
   max-width: 3dvh;
-  margin-top: 5dvh;
+  margin-top: 8dvh;
   margin-bottom: -5dvh;
+  padding-top: 3dvh;
 }
 
 h4 {
@@ -157,37 +158,38 @@ h4 {
   font-size: 9dvh;
   max-width: 50dvh;
   margin-bottom: -2dvh;
+  margin-top: -1dvh;
   line-height: 10dvh;
-  padding-top: 1dvh;
   padding-left: 1dvh;
 }
 
 .Barcode {
   padding-left: 1dvh;
   padding-bottom: 2dvh;
-  margin-top: 5dvh;
+  margin-top: 8dvh;
 }
 
 img {
   width: 10dvw;
+  height: 25dvh;
+  min-width: none;
+  max-width: fit-content;
 }
-
-/* DO THIS NEXT TIME!!! (Rachel, 11/19/26 */
 
 .Sell {
   color: rgb(196, 150, 124);
-  padding-left: 50px;
-  margin-top: -150px;
-  max-width: 250px;
-  padding-bottom: 15px;
+  padding-left: 18dvh;
+  margin-top: -35dvh;
+  padding-bottom: 1dvh;
 }
 
 h5 {
   font-family: "Hammersmith One", sans-serif;
   font-weight: 400;
   font-style: normal;
-  font-size: larger;
-  line-height: 35px;
+  font-size: 5dvh;
+  line-height: 12dvh;
+  max-width: 65dvh;
 }
 
 footer {
